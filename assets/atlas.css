@@ -291,7 +291,8 @@ button:hover{border-color:var(--head)}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:4px}
 .pair img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#f3f5f8}
 .pairs figcaption{font-size:16px;line-height:1.5;color:var(--text);margin-top:8px}
-.pairs figcaption .hand{font-size:20px;color:var(--ink);margin-right:6px}
+.pairs figcaption .hand{display:block;font-size:20px;color:var(--ink)}
+.pairs .sides{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px}
 @media (max-width:900px){
   .head-split{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:40px}
   .lead{max-width:420px}
