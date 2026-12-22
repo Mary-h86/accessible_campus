@@ -52,6 +52,7 @@ footer p{max-width:1050px;margin:auto}
 
 /* Assessment of the route, in the team's words. */
 .assessment .intro{max-width:690px}
+.assessment-note{max-width:690px;margin-top:22px}
 .two-lists{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px;margin-top:26px}
 .two-lists h3{font-size:22px}
 .dotted{list-style:none;padding:0}
@@ -62,6 +63,8 @@ footer p{max-width:1050px;margin:auto}
 
 /* Route map. */
 .map-figure figcaption{margin-top:12px;font-size:16px;color:var(--muted)}
+.route-map.for-phone{display:none}
+.ws-mark{transform-box:fill-box;transform-origin:center;transform:scale(var(--u,1))}
 .route-map text.building{fill:#4a4a4a;paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
 .stops{list-style:none;padding:0;display:flex;flex-wrap:wrap;justify-content:flex-start;gap:6px 22px;margin-bottom:6px;color:var(--text)}
 .stop{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:3px;background:#26262c;color:#fff;font-weight:700;font-size:15px;margin-right:4px}
@@ -183,10 +186,11 @@ button:hover{border-color:var(--head)}
   .two-lists{grid-template-columns:1fr}
   .multiples{grid-template-columns:1fr}
   .card-top{flex-direction:column;gap:0}
-  .map-figure{overflow-x:auto}
-  .map-figure svg{min-width:560px}
-  .explorer-map{overflow-x:auto}
-  #ws-map{min-width:960px}
+  .route-map.for-desk{display:none}
+  .route-map.for-phone{display:block}
+  #ws-map{--u:2.8;--s:1.9}
+  #ws-map .ws-end{--u:1.5}
+  .explorer-map .map-key{grid-template-columns:1fr}
   .plot{overflow-x:auto}
   .plot svg{min-width:610px}
   main>section,main>figure{margin-top:60px}
@@ -363,3 +367,10 @@ h3.sub{margin-top:54px}
 main>section.goal{margin-top:56px}
 .goal p{font-size:20px;line-height:1.6;margin-top:12px}
 .goal+.wide{margin-top:56px}
+.entry-source{font-size:15px;color:var(--muted);margin-top:2px}
+/* Phones: a long note beside a photograph heading wraps, and an open question table scrolls inside its fold. */
+@media (max-width:700px){.photo-unit h2 .hand{white-space:normal}}
+.questions details{overflow-x:auto}
+.questions .numbers th[scope=row]{white-space:normal;min-width:190px}
+/* The site's note under a paragraph of a group's report. */
+.site-note{margin:8px 0 4px;padding-left:12px;border-left:3px solid var(--rule);color:var(--muted);font-size:16px}
