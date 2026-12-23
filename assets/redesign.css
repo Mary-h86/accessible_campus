@@ -1,0 +1,168 @@
+/* Styles of the test version (redesign.py). They add to atlas.css. */
+.top nav{gap:6px 22px}
+.table-note{margin-top:34px}
+.wide .more,.column .more{margin-top:16px}
+
+/* Agreement by question and segment: one hand-drawn dot for each comparison of two raters.
+   The layout follows the tabular figures of Morphocode: hairlines, a label column, counts
+   under the marks. */
+.dot-defs{position:absolute}
+.dot-figure{margin-top:30px}
+.dot-figure figcaption span{display:block;font:600 24px/1.15 var(--heading);color:var(--head)}
+.dot-figure figcaption span+span{color:#9aa0a8}
+.dot-table{width:100%;border-collapse:collapse;margin-top:12px;table-layout:fixed}
+.dot-table thead th{font-size:19px;font-weight:400;color:var(--ink);text-align:left;padding:8px 0 6px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dot-table thead th:first-child{width:27%}
+.dot-table tbody th{text-align:left;vertical-align:top;font-weight:700;color:var(--head);font-size:17px;line-height:1.25;padding:12px 16px 12px 0;border-bottom:1px solid var(--rule)}
+.dot-table tbody th small{display:block;font-weight:400;font-size:14.5px;color:var(--muted);margin-top:3px}
+.dot-table td{vertical-align:top;padding:13px 6px 10px 0;border-bottom:1px solid var(--rule)}
+.dot-table td small{display:block;font-size:14.5px;color:var(--muted);margin-top:3px}
+.dot-table .dots{display:block}
+.dot-table span.field,.dot-table span.virtual{display:none}
+#by-segment:has(#heat-field:checked) .dot-table span.cross,
+#by-segment:has(#heat-virtual:checked) .dot-table span.cross{display:none}
+#by-segment:has(#heat-field:checked) .dot-table span.field,
+#by-segment:has(#heat-virtual:checked) .dot-table span.virtual{display:inline}
+.dot-table td span,.dot-table th small span{display:block}
+#by-segment:has(#heat-field:checked) .dot-table td span.field,
+#by-segment:has(#heat-virtual:checked) .dot-table td span.virtual,
+#by-segment:has(#heat-field:checked) .dot-table th small span.field,
+#by-segment:has(#heat-virtual:checked) .dot-table th small span.virtual{display:block}
+.dot-table td span.field,.dot-table td span.virtual,.dot-table th small span.field,.dot-table th small span.virtual{display:none}
+.dot-lead{max-width:690px;margin-top:8px}
+.heat-modes{border:0;padding:0;margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 26px;font-size:18px}
+.heat-modes legend{font-weight:700;color:var(--head);padding:0;margin-bottom:6px}
+.heat-modes label{display:flex;align-items:center;gap:8px;cursor:pointer}
+.heat-modes input{width:18px;height:18px;accent-color:var(--head)}
+.dot-key{display:grid;gap:6px;margin-top:20px}
+.dot-key li{display:grid;grid-template-columns:30px 1fr;align-items:center;gap:8px}
+.dot-key svg{flex:0 0 auto;width:auto;height:auto}
+#by-segment h3.sub{margin-top:54px}
+@media (max-width:760px){.dot-table{table-layout:auto}.dot-figure{overflow-x:auto}.dot-table{min-width:720px}}
+
+/* Capture dates of the imagery */
+.imagery-chart{margin-top:34px;max-width:690px}
+.imagery-chart figcaption{font-size:21px;color:var(--ink)}
+.imagery-chart svg{width:100%;height:auto;display:block;margin-top:4px}
+#imagery .map-key{margin-top:26px;display:grid;gap:6px}
+#imagery .map-key svg{width:30px;height:22px}
+
+/* Answers of the forms: in a segment view and in the case studies */
+.forms{margin-top:10px;table-layout:auto}
+.forms th[scope=row]{font-weight:700;color:var(--head);width:34%}
+.forms .group th{font:400 19px/1.2 var(--hand,inherit);color:var(--ink);padding-top:16px;border-bottom:1.5px solid var(--line)}
+.forms caption{caption-side:top;text-align:left;font-size:16px;color:var(--muted);padding-bottom:4px}
+.forms-note{font-size:16px;color:var(--muted);margin-top:10px}
+.segment-forms{margin-top:30px;padding-top:22px;border-top:1px dashed var(--line)}
+.segment-forms .field-head{margin-top:0}
+.column>.forms{max-width:none}
+.column .forms+p,.column .forms-note+p{margin-top:22px}
+
+/* Topics on the forms and in the walk logs: the drawings of the log entries, by route */
+.dot-table.topics thead th:first-child{width:17%}
+.dot-table.topics thead th:nth-child(2),.dot-table.topics thead th:nth-child(3){width:19%}
+.dot-table.topics td.asks{font-size:15.5px;line-height:1.35;color:var(--text);padding-right:18px}
+.entry-marks{display:flex;flex-wrap:wrap;gap:0 2px;margin:-4px 0 0 -4px}
+.entry-marks svg{width:28px;height:28px}
+.dot-table td .entry-marks{display:flex}
+.nothing{color:var(--muted)}
+#records .numbers{margin-top:44px}
+
+.tally{display:block}
+.tally b{display:inline-block;min-width:1.15em;font-weight:700;color:var(--head)}
+
+/* Case studies */
+.wide>.entries{margin-top:22px}
+.case .wide+.column{margin-top:30px}
+.case .column>.forms{margin-top:18px}
+
+/* Home page: an entry that leads to one page has its title as the link */
+
+/* Home page: a route entry under the pointer dims the other routes on the map */
+.home-map.has-on a:not(.is-on){opacity:.28}
+.home-map a{transition:opacity .15s}
+.route-cards li.is-on h2 a{box-shadow:inset 0 -.38em 0 #ffd23f}
+
+/* Figure titles in two lines, the second in gray */
+.fig-title span{display:block;font:600 24px/1.15 var(--heading);color:var(--head)}
+.fig-title span+span{color:#9aa0a8}
+.detour{margin-top:30px}
+.detour .fig-title{margin-bottom:12px}
+.detour .map-key{display:grid;gap:6px}
+
+/* Answer grids of the audits page: marks drawn like the dots, with the code letters by hand */
+.states .marks,.state-key .marks{gap:3px}
+.states .marks i,.state-key .marks i{width:14px;height:14px;border-radius:47% 53% 52% 48%/52% 46% 54% 48%;font:400 13px/15px var(--hand);background:none}
+.states .marks i:nth-child(even){border-radius:53% 47% 46% 54%/48% 55% 45% 52%}
+.states .marks .a,.state-key .marks .a{background:#c9ccd6}
+.states .marks .b,.state-key .marks .b{box-shadow:inset 0 0 0 1.4px #8c9096}
+.states .marks .V,.state-key .marks .V{color:#e8590c;box-shadow:inset 0 0 0 1.4px #e8590c}
+.states .marks .C,.state-key .marks .C{color:#1f6fd1;box-shadow:inset 0 0 0 1.4px #1f6fd1}
+.states .marks .T,.state-key .marks .T{color:#c2185b;box-shadow:inset 0 0 0 1.4px #c2185b}
+.states .marks .x,.state-key .marks .x{background:#6b7078;color:#fff}
+.states .marks .n,.state-key .marks .n{background:radial-gradient(circle,#a9aeb8 0 2px,transparent 2.5px)}
+
+/* Case studies: each case opens with a rule */
+.case::before{content:"";display:block;width:calc(100% - 40px);max-width:1050px;margin:0 auto 22px;border-top:2px solid var(--head)}
+
+/* Tile grid of the field forms, after step 11 of the instructor's notebook */
+.tile-figure{margin:26px 0 34px}
+.tile-figure .problem-title{font-size:23px;margin-bottom:14px}
+.tile-figure svg{display:block;max-width:100%;height:auto}
+.tile-figure figcaption{font-size:16px;line-height:1.45;color:var(--muted);margin-top:12px;max-width:470px}
+
+
+/* Drawn menus: the items as stops on one hand-drawn curved line (path_nav in pages.py). The
+   list of parts of a page is drawn this way on a screen 1200px wide or wider, and stays a bar
+   across the page on a narrower one. The home page lists the pages of the site in the same
+   way on a screen 1280px wide or wider, where the top menu has the same links. */
+.path-line,.path .path-dot svg,.path .path-dot.plain,.path-menu{display:none}
+@media (min-width:1200px){
+  .has-side .frame{grid-template-columns:320px minmax(0,1fr);max-width:1410px}
+  .has-side .top-inner{max-width:1410px}
+  .has-side footer p{max-width:1370px}
+  .path-side{padding:58px 0 24px 22px}
+  .path{position:relative;width:var(--w);height:var(--h)}
+  .path ol{list-style:none;margin:0;padding:0;display:block;overflow:visible;white-space:normal}
+  .path-line{display:block;position:absolute;inset:0}
+  .path li{position:absolute;left:var(--x);top:var(--y);transform:translateY(-50%)}
+  .path a,.path-side a{display:flex;align-items:center;gap:10px;padding:0;border:0;color:var(--muted);text-decoration:none;font-family:var(--hand);font-weight:400;font-size:19px;line-height:1.2}
+  .path .path-dot,.path .path-dot.plain{display:block;position:relative;flex:0 0 auto;line-height:0}
+  .path .path-dot svg{display:block}
+  .path .path-dot path{fill:#fff;transition:fill .15s}
+  .path-side a .path-dot .hand{position:absolute;inset:0;display:grid;place-items:center;font-size:17px;line-height:1;color:var(--muted)}
+  .path a:hover .path-dot path,.path a:focus-visible .path-dot path{fill:#ffd23f}
+  .path a:hover>span:last-child,.path a:focus-visible>span:last-child{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
+  .path a[aria-current]{color:var(--head)}
+  .path a[aria-current] .path-dot path{fill:var(--head);stroke:var(--head)}
+  .path-side a[aria-current] .path-dot .hand{color:#fff}
+}
+@media (min-width:1280px){
+  .has-aside .frame{display:grid;grid-template-columns:320px minmax(0,1fr);max-width:1410px;margin-inline:auto}
+  .has-aside .top-inner{max-width:1410px}
+  .has-aside footer p{max-width:1370px}
+  .path-menu{display:block;position:sticky;top:var(--top-h);align-self:start;padding:58px 0 24px 22px}
+}
+
+/* Top menu: the links start at the left edge of the page text. Beside a side menu, the site
+   name sits over the side menu and the links start where the text starts. On a page without a
+   side menu, the links are a row under the site name. */
+.top-inner{display:block}
+.top nav{margin-top:8px}
+@media (min-width:1200px){
+  .has-side .top-inner{display:grid;grid-template-columns:320px minmax(0,1fr);align-items:baseline;gap:0;padding-inline:0}
+  .has-side .top .brand{padding-left:22px}
+  .has-side .top nav{margin-top:0;padding-inline:20px}
+}
+@media (min-width:1280px){
+  .has-aside .top-inner{display:grid;grid-template-columns:320px minmax(0,1fr);align-items:baseline;gap:0;padding-inline:0}
+  .has-aside .top .brand{padding-left:22px}
+  .has-aside .top nav{margin-top:0;padding-inline:20px}
+}
+
+/* Phone: the top menu is one row that scrolls sideways, like the list of parts under it. */
+@media (max-width:700px){
+  .top-inner{display:block;padding:14px 20px 0}
+  .top nav{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;gap:24px;margin-top:0;padding:10px 0 12px;scrollbar-width:none}
+  .top nav::-webkit-scrollbar{display:none}
+}
