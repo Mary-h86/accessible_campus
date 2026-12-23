@@ -1,5 +1,3 @@
-// The card shows one segment at a time. Without this script, every segment is listed in order
-// below the six small maps, and the panel links jump to them.
 document.documentElement.classList.add('js');
 
 for (const card of document.querySelectorAll('[data-card]')) {
@@ -11,11 +9,9 @@ for (const card of document.querySelectorAll('[data-card]')) {
   let timer = null;
 
   for (const nav of card.querySelectorAll('[data-nav]')) nav.hidden = false;
-  // Play is not offered to readers who ask their system for less motion.
   card.querySelector('[data-controls]').hidden = reduceMotion;
 
   function setHash(hash) {
-    // File URLs refuse history changes in some browsers.
     try { history.replaceState(null, '', hash || location.pathname + location.search); } catch {}
   }
 

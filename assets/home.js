@@ -1,5 +1,3 @@
-// A route entry under the pointer, or with keyboard focus, dims the other two routes on the
-// map. A route on the map marks its entry in the same way.
 const map = document.querySelector('.home-map');
 const cards = Array.from(document.querySelectorAll('.route-cards > li'));
 const links = map ? Array.from(map.querySelectorAll('a')) : [];

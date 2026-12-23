@@ -1,7 +1,3 @@
-// Walkshed map of a route. The build computes, for each path end, the walking distance from
-// the nearest point of the route (pages.network_json). This script cuts each path where the
-// chosen walk runs out, draws the reached paths as one pale band, and fills the buildings
-// within reach.
 (async function () {
   const root = document.querySelector('[data-explorer]');
   if (!root) return;
@@ -13,7 +9,6 @@
   const fmt = n => Math.round(n).toLocaleString('en-US');
   const rows = Array.from(root.querySelectorAll('.reached li[data-b]'));
 
-  // Cumulative lengths of each drawn path, to cut it at a share of its length.
   const drawn = net.edges.map(([, , , c]) => {
     const cum = [0];
     for (let k = 2; k < c.length; k += 2) {
@@ -33,7 +28,6 @@
     return out;
   }
 
-  // The same rule as geo.Network.reached_from.
   function reached(limit) {
     const parts = [];
     net.edges.forEach(([du, dv, length, , sources], i) => {
@@ -88,8 +82,6 @@
     root.dataset.buildings = String(inside.size);
   }
 
-  // Pointing at a building names it on the map and marks it in the panel. Pointing at a name
-  // in the list does the same.
   const info = new Map(net.buildings.map(([n, d, name, place]) => [n, { d, name, place }]));
   const hover = $('ws-hover');
   const hoverText = hover.querySelector('text');
